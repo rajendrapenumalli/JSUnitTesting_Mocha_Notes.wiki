@@ -8,3 +8,4 @@
 ### References:
 * https://javascript.info/testing-mocha
 * https://www.sencha.com/products/test/
+* https://docs.sencha.com/sencha_test/2.0.0/
